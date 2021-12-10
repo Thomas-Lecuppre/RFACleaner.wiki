@@ -1,4 +1,4 @@
-### Bienvenue sur le wiki de l'applicatino RFACleaner.
+### Bienvenue sur le wiki de l'application RFACleaner.
 
 ***
 
